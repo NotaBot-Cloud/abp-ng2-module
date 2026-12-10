@@ -6,11 +6,13 @@ Issues of this repository are tracked on https://github.com/aspnetboilerplate/as
 
 ## Installation
 
-To install this library, run:
+Install the Angular 22-compatible version from this fork:
 
 ```bash
-$ npm install abp-ng2-module --save
+npm install github:NotaBot-Cloud/abp-ng2-module#master
 ```
+
+When npm installs the GitHub dependency, it builds the Angular library and packages the compiled output automatically.
 ## Development
 
 To generate all `*.js`, `*.js.map` and `*.d.ts` files:

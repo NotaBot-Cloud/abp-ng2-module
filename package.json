@@ -1,12 +1,30 @@
 {
   "name": "abp-ng2-module",
   "version": "14.0.0",
+  "type": "module",
+  "files": [
+    "dist/abp-ng2-module"
+  ],
+  "main": "./dist/abp-ng2-module/fesm2022/abp-ng2-module.mjs",
+  "module": "./dist/abp-ng2-module/fesm2022/abp-ng2-module.mjs",
+  "types": "./dist/abp-ng2-module/types/abp-ng2-module.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/abp-ng2-module/types/abp-ng2-module.d.ts",
+      "default": "./dist/abp-ng2-module/fesm2022/abp-ng2-module.mjs"
+    },
+    "./package.json": {
+      "default": "./package.json"
+    }
+  },
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
+    "build:package": "ng build abp-ng2-module --configuration production",
     "test": "ng test",
     "lint": "ng lint",
+    "prepare": "npm run build:package",
     "publish": "ng build abp-ng2-module --configuration production && cd dist && cd abp-ng2-module && npm publish"
   },
   "private": false,
@@ -29,6 +47,14 @@
     "url": "https://github.com/NotaBot-Cloud/abp-ng2-module/issues"
   },
   "dependencies": {
+    "tslib": "^2.8.1"
+  },
+  "peerDependencies": {
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
     "@angular/animations": "^22.3.3",
     "@angular/common": "^22.3.3",
     "@angular/compiler": "^22.3.3",
@@ -38,11 +64,8 @@
     "@angular/platform-browser-dynamic": "^22.3.3",
     "@angular/router": "^22.3.3",
     "rxjs": "~7.8.2",
-    "tslib": "^2.8.1",
     "zone.js": "~0.16.0",
-    "abp-web-resources": "6.1.0"
-  },
-  "devDependencies": {
+    "abp-web-resources": "6.1.0",
     "@angular-devkit/build-angular": "^22.3.1",
     "@angular/build": "^22.3.1",
     "@angular/cli": "^22.3.1",
