@@ -1,6 +1,9 @@
 {
   "name": "abp-ng2-module",
-  "version": "13.0.0",
+  "version": "14.0.0",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "keywords": [
     "angular",
     "aspnetboilerplate"
@@ -12,16 +15,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aspnetboilerplate/abp-ng2-module"
+    "url": "https://github.com/NotaBot-Cloud/abp-ng2-module"
   },
   "bugs": {
-    "url": "https://github.com/aspnetboilerplate/abp-ng2-module/issues"
+    "url": "https://github.com/NotaBot-Cloud/abp-ng2-module/issues"
   },
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.8.1"
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0"
   }
 }

@@ -6,19 +6,20 @@
     "abp-ng2-module": {
       "projectType": "library",
       "root": "projects/abp-ng2-module",
-      "sourceRoot": "projects/abp-ng2-module/src",
+      "sourceRoot": "projects/abp-ng2-module",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular-devkit/build-angular:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/abp-ng2-module/tsconfig.lib.json",
-            "project": "projects/abp-ng2-module/ng-package.json"
+            "outputPath": "dist/abp-ng2-module"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/abp-ng2-module/tsconfig.lib.prod.json"
-            }
+            },
+            "development": {}
           }
         },
         "test": {
@@ -31,7 +32,6 @@
         }
       }
     }},
-  "defaultProject": "abp-ng2-module",
   "cli": {
     "analytics": false
   }
